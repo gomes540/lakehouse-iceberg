@@ -122,8 +122,8 @@ Não é necessário instalar Airflow, Trino, dbt ou Java na máquina. Tudo roda 
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/gomes540/lakehouse.git
-cd lakehouse
+git clone https://github.com/gomes540/lakehouse-iceberg.git
+cd lakehouse-iceberg
 ```
 
 ### 2. Criar o arquivo de ambiente
