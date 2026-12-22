@@ -1,0 +1,8 @@
+dbt-trino
+astronomer-cosmos==1.16.1
+trino
+pyiceberg[s3,pyarrow]
+boto3
+pandas
+pyarrow
+requests

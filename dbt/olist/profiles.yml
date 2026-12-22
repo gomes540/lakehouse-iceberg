@@ -1,0 +1,13 @@
+olist:
+  target: dev
+  outputs:
+    dev:
+      type: trino
+      method: none
+      user: airflow
+      host: "{{ env_var('TRINO_HOST', 'trino') }}"
+      port: 8080
+      database: iceberg
+      schema: silver
+      threads: 2
+      http_scheme: http

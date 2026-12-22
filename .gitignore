@@ -1,0 +1,11 @@
+logs/
+config/
+plugins/
+dbt/olist/target/
+dbt/olist/logs/
+dbt/olist/dbt_packages/
+dbt/olist/.user.yml
+__pycache__/
+*.pyc
+.env
+.env.local
